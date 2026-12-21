@@ -1,11 +1,110 @@
 {
- "v": 1,
- "t": "2026-12-21T12:08:05.726Z",
+ "v": 2,
+ "t": "2026-12-21T12:12:29.970Z",
  "ml": "https://1drv.ms/f/c/57c0cd6dacd3d1e4/IgCPWCMBjpouRrbFXjspzFvLAWbQRiknK1EiJQ6VihsEzVw",
  "k": [
   {
    "n": "2026 Adventskonzert",
    "d": "2026-12-13",
+   "p": [
+    {
+     "nr": 1,
+     "t": "A New Age",
+     "k": "Armin Kofler",
+     "a": "",
+     "du": 338
+    },
+    {
+     "nr": 2,
+     "t": "A Moleson",
+     "k": "",
+     "a": "",
+     "du": 0
+    },
+    {
+     "nr": 3,
+     "t": "Adventures In Brass",
+     "k": "",
+     "a": "",
+     "du": 0
+    },
+    {
+     "nr": 4,
+     "t": "All I Ask Of You",
+     "k": "",
+     "a": "",
+     "du": 0
+    },
+    {
+     "nr": 5,
+     "t": "Joy!",
+     "k": "",
+     "a": "",
+     "du": 0
+    },
+    {
+     "nr": 6,
+     "t": "Let it go",
+     "k": "",
+     "a": "",
+     "du": 0
+    },
+    {
+     "nr": 7,
+     "t": "Mr Jums",
+     "k": "",
+     "a": "",
+     "du": 0
+    },
+    {
+     "nr": 8,
+     "t": "Nadal",
+     "k": "",
+     "a": "",
+     "du": 0
+    },
+    {
+     "nr": 9,
+     "t": "Stille Nacht",
+     "k": "",
+     "a": "",
+     "du": 0
+    }
+   ],
+   "au": [
+    {
+     "n": "A MOLÉSON.mp3",
+     "u": "https://1drv.ms/v/c/57c0cd6dacd3d1e4/IQDu2JZRStSrSp0DscntQ5eYAY-79fNOYFaxkL8bxodfOyc"
+    },
+    {
+     "n": "A NEW AGE",
+     "u": "https://1drv.ms/v/c/57c0cd6dacd3d1e4/IQD2XueLCwh9TIHnXfmUZuywAWrjQFOwe8IVk9qPSt5aVHE"
+    },
+    {
+     "n": "Adventures In Brass.mp3",
+     "u": "https://1drv.ms/v/c/57c0cd6dacd3d1e4/IQDBYg-sJmUsSoAM9IDMJUbTASdSKzKfbpU165bcBJZFFE8"
+    },
+    {
+     "n": "All I Ask Of You.mp3",
+     "u": "https://1drv.ms/v/c/57c0cd6dacd3d1e4/IQCIfTmX3SkuQYGP0m2-I6hOAaKpaC_tQr042c9v9nUtWto"
+    },
+    {
+     "n": "JOY!.mp3",
+     "u": "https://1drv.ms/v/c/57c0cd6dacd3d1e4/IQBx-Bdqes0VQo9W05jK7Hi_AUdsI5BEWbiiydXVjracNEA"
+    },
+    {
+     "n": "Let it go.mp3",
+     "u": "https://1drv.ms/v/c/57c0cd6dacd3d1e4/IQAaKO2oU0wjRYp1ZG-ioic4Afi9jqF7ceyOjfl2nnMM0iQ"
+    },
+    {
+     "n": "Mr Jums.mp3",
+     "u": "https://1drv.ms/v/c/57c0cd6dacd3d1e4/IQBKro2xj13_RKBXpnFWd2iGATa77OuFZ-6WMVSzhYu1zm4"
+    },
+    {
+     "n": "Nadal.mp3",
+     "u": "https://1drv.ms/v/c/57c0cd6dacd3d1e4/IQBipZhYnfWBQbGr_YZRR--pAYnqB-3_U0XbpbAvcL-5B1M"
+    }
+   ],
    "st": [
     {
      "k": "sop",
@@ -300,6 +399,30 @@
   {
    "n": "Test Frühlingskonzert 2027",
    "d": "2027-03-21",
+   "p": [
+    {
+     "nr": 1,
+     "t": "American Patrol_Meacham-Delhaye arr. Molenaar",
+     "k": "",
+     "a": "",
+     "du": 0
+    },
+    {
+     "nr": 2,
+     "t": "8 Adagios_arr. van Lijnschooten",
+     "k": "",
+     "a": "",
+     "du": 0
+    },
+    {
+     "nr": 3,
+     "t": "A Northumbrian Suite",
+     "k": "Stuart Johnson",
+     "a": "",
+     "du": 0
+    }
+   ],
+   "au": [],
    "st": [],
    "og": [
     {
