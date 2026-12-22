@@ -1,0 +1,24 @@
+name: Verlagssuche
+# Sucht für die Notenarchiv-App ein Stück bei Brass-Band-Verlagen und legt das Ergebnis unter verlage/ ab.
+on:
+  repository_dispatch:
+    types: [verlage]
+permissions:
+  contents: write
+jobs:
+  suche:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Suchen
+        env:
+          T: ${{ github.event.client_payload.t }}
+          ID: ${{ github.event.client_payload.id }}
+          TEST: ${{ github.event.client_payload.test }}
+          REPO: ${{ github.repository }}
+          GH: ${{ github.token }}
+        run: |
+          U=https://raw.githubusercontent.com/grobma/Notenarchiv-prod
+          B=main; if [ "$TEST" = "true" ]; then B=development; fi
+          curl -fsSL "$U/$B/werkzeug/verlage.mjs" -o verlage.mjs || curl -fsSL "$U/development/werkzeug/verlage.mjs" -o verlage.mjs
+          node verlage.mjs
