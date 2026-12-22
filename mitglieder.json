@@ -1,6 +1,6 @@
 {
  "v": 2,
- "t": "2026-12-21T20:48:04.628Z",
+ "t": "2026-12-22T12:58:00.513Z",
  "ml": "https://1drv.ms/f/c/57c0cd6dacd3d1e4/IgAzqv_WOASFTq8qG2kQxKMBAV4Sfaj-egHG8OaJUVrFwR8",
  "ac": "petrol",
  "k": [
@@ -327,6 +327,280 @@
      ]
     }
    ]
+  },
+  {
+   "n": "Neujahres-Apero 2027",
+   "d": "2027-01-03",
+   "p": [
+    {
+     "nr": 1,
+     "t": "Stop",
+     "k": "Spice Girls",
+     "a": "van Kraeydonck",
+     "du": 0
+    }
+   ],
+   "au": [],
+   "st": [
+    {
+     "k": "sop",
+     "n": "Es-Sopran-Cornet",
+     "g": "Cornets",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQC2gJi4MYDCSYJna2KuRvITARligmRuiFcpHC_aGZ7pyLo",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDOo8xjf0crQqnwLSh2pDEhAc3wmM_S0S0FkeYyJ3rk5ow"
+      }
+     ]
+    },
+    {
+     "k": "solo",
+     "n": "Solo-Cornet",
+     "g": "Cornets",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCl1SASRiSMQbe3dr7zCvb6AeQJK3pnTce3E2FDjo_X2aY",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAWjtNGzFmSTJXflsNgt_WvAQWtRypkh9JHnNA5MVAi9Mw"
+      }
+     ]
+    },
+    {
+     "k": "rep",
+     "n": "Repiano-Cornet",
+     "g": "Cornets",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCFsnmWsJ7fQo2dEIOCBDryAUubb119Z-qr1BYbMtRkGhg",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCyC_FY17W-SpIlVdiWrpH1AaAi4pGLt7Ygbm1BH4fCgCc"
+      }
+     ]
+    },
+    {
+     "k": "c2",
+     "n": "2. Cornet",
+     "g": "Cornets",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDV0Gg3-CQ6QJ3NMAznzQBDAQ6CQKKw4Hz7u9XIWN5bHBw",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQBbqJohhYv5SJqCZCCbFao6AZa5cHQnoceQI33W9P12Bcg"
+      }
+     ]
+    },
+    {
+     "k": "c3",
+     "n": "3. Cornet",
+     "g": "Cornets",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQArsbLWkUKeRIDkDDNasqg7ARz75g23MH-knZcpbCZBq3Q",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAdW7zQbQZQTZxltTdsQS_SAcLoE4tvQLK9OFHWrQ7mfWk"
+      }
+     ]
+    },
+    {
+     "k": "flg",
+     "n": "Flügelhorn",
+     "g": "Cornets",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCv45TQg7OPQ5Ols95ipETWAbTaaTj5YfkwbHfvJst9Ve4",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQB4EnxEU7ORTpNpLoX64TOOAdp61ztorD5k9Bo866ZN5so"
+      }
+     ]
+    },
+    {
+     "k": "hs",
+     "n": "Solo-Es-Horn",
+     "g": "Hörner und Mittelstimmen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDEfvT4sTPJRoS2KnXSn7zCAfRZ_pTRYlWI1J5OV9rnqDU",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQBbstxYXzmYTY-OqA1FxAMJAX4hWk_ei8cv3JhgMhxkhlA"
+      }
+     ]
+    },
+    {
+     "k": "h1",
+     "n": "1. Es-Horn",
+     "g": "Hörner und Mittelstimmen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDBPi2AzlnzRL8-qyLy8Q2SAY7dcgf3PjvcMQXLKq8_xLw",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQChSPOl6GP0Sp6xSKxJgtRcAaWl0Hqq7Ko1PLnATepCnjo"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "n": "2. Es-Horn",
+     "g": "Hörner und Mittelstimmen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQBtIqXoBYfvSLTaDc1-HnKDAURJ-8nn4PbFlvgoGs0lNcs",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQACogfm7H1tR70kk2MDApWNAWH7gxB_RAO-7_eeUXpp6Co"
+      }
+     ]
+    },
+    {
+     "k": "b1",
+     "n": "1. Bariton",
+     "g": "Hörner und Mittelstimmen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAccxxxgkKDQ5fBokwwdE9UAT3ssV85qDFSxPA20OH5LS8",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAGsbfws9XBQbny87LB9D5YAT-x-ddT2kQY_vPVW53uUMY"
+      }
+     ]
+    },
+    {
+     "k": "b2",
+     "n": "2. Bariton",
+     "g": "Hörner und Mittelstimmen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQArNbBcSmGGTYxnx0JUEJxIAXpHCDg741FvDq3ow36-NOo",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQBdfoeadvEoT7YAR6h2Ub8aAVUpO-Emt_txUwe3X1T3L6w"
+      }
+     ]
+    },
+    {
+     "k": "eu",
+     "n": "Euphonium",
+     "g": "Hörner und Mittelstimmen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAKJLQqqAn8SIiBLpV8uFzSAZWZkqqCZ7dfexG0nwZWbKc",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAo1NjmIzzATIZScMDcSY58ASA7IjYlGI6ubAhLIUnWDVE"
+      }
+     ]
+    },
+    {
+     "k": "t1",
+     "n": "1. Posaune",
+     "g": "Posaunen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQB4WGO6nd0zT6lP1E1tvKdlAZfREDCGyakIyxwrf9gV0gs",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQD46EmrOeMyRoBgfMHNP9yxAQvYRnVmfFsZF9rq9VCkiZ0"
+      }
+     ]
+    },
+    {
+     "k": "t2",
+     "n": "2. Posaune",
+     "g": "Posaunen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDFxBeEdpFeSYuF7PfIqCWnAWxlbxd35fkG7OzugYF5wGM",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCTuyKMMT_dR4SGvnCQcqUAAQdGHRX2cpIGi41Am_ErSnw"
+      }
+     ]
+    },
+    {
+     "k": "bt",
+     "n": "Bassposaune",
+     "g": "Posaunen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCjyooG26P4RYwrmAOp3v0oAQ7ssIiOMw-ffAa77YdsMAc",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAj_nq3kxRGQLgZZ7O4U7ivAZpM5LdNOs7ZXBN6-1hXZG4"
+      }
+     ]
+    },
+    {
+     "k": "eb",
+     "n": "Es-Bass",
+     "g": "Bässe",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQB0fH3Cdv7TTp4YPmnA7HpdAf8XJIbB6qRpPCnfo4ehiW4",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDTMHxoWX4ySq1MsAMtaqjmAV6XoceG3GlFdvaug-6Dz88"
+      }
+     ]
+    },
+    {
+     "k": "bb",
+     "n": "B-Bass",
+     "g": "Bässe",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQBXiBppnP3pSbLaTJkNJC1_AbAm-fu9RCaAO9y7q9g7VsI",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQBcVm8X-iaISKLSOBjrRA9RASypneSCQv3NzNSKtaq_xAo"
+      }
+     ]
+    },
+    {
+     "k": "pc",
+     "n": "Percussion",
+     "g": "Percussion",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQA-0bNl9I02QY4scLwEH8IJAVNOGsQFbnfSLPXbB1G4N0g",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop – Percussion 1",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCv2EowGnW8Rasp9rcNTY4aAUHxsbO5hlJjapR9rcuH3is"
+      },
+      {
+       "nr": 1,
+       "t": "Stop – Percussion 2",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQBUL4YLOXl2RqYKfLbYNeWVAbvqZKX5ZA2_noFdFzMLnkM"
+      },
+      {
+       "nr": 1,
+       "t": "Stop – Percussion 3",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDOY2NHA-vVQKPinhy6oqlBAWf_MLJeIueIcHd0oZ7UEfU"
+      }
+     ]
+    },
+    {
+     "k": "sc",
+     "n": "Partitur",
+     "g": "Dirigent",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCy2_AOhlwzTY33Z388aKOgAX6TnM0hMQbnrHBxaqLK6T4",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Stop",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDoci1dwFXrR7rmC3J8s2O0AY3TTmnn2vfoG57IQUyS92Y"
+      }
+     ]
+    }
+   ],
+   "og": []
   }
  ]
 }
