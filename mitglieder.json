@@ -1,6 +1,6 @@
 {
  "v": 2,
- "t": "2026-12-22T13:12:23.810Z",
+ "t": "2026-12-22T14:47:38.404Z",
  "ml": "https://1drv.ms/f/c/57c0cd6dacd3d1e4/IgAzqv_WOASFTq8qG2kQxKMBAV4Sfaj-egHG8OaJUVrFwR8",
  "ac": "petrol",
  "k": [
@@ -118,7 +118,7 @@
     {
      "n": "Nadal.mp3",
      "u": "https://1drv.ms/v/c/57c0cd6dacd3d1e4/IQDNuUCruqnPRLf-yuAnCJX2AaLGLeB-atVBHDz4-I5gmp0",
-     "du": 264,
+     "du": 0,
      "nr": 8
     }
    ],
@@ -601,6 +601,58 @@
     }
    ],
    "og": []
+  },
+  {
+   "n": "Frühlingskonzert 2027",
+   "d": "2027-03-21",
+   "p": [
+    {
+     "nr": 1,
+     "t": "Fanfare for a new age",
+     "k": "Goff Richards",
+     "a": "",
+     "du": 0
+    },
+    {
+     "nr": 2,
+     "t": "The Music of the Night",
+     "k": "A.L. Webber",
+     "a": "Himes",
+     "du": 0
+    }
+   ],
+   "au": [],
+   "st": [],
+   "og": [
+    {
+     "nr": 1,
+     "t": "Fanfare for a new age",
+     "f": [
+      {
+       "n": "Fanfare for a new age_Goff Richards_Partitur.pdf",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQC88-wPAgouS6IjF4etd0W_AcMJimgX6GrYKqCMLoz8ZZg"
+      },
+      {
+       "n": "Fanfare for a new age_Goff Richards_Stimmen.pdf",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCoCtRZGEjPQLybhxxXBqWqATAKk6qACmxxh4AZ4_Bmdbo"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "t": "The Music of the Night",
+     "f": [
+      {
+       "n": "The Music of the Night_A.L. Webber arr. Himes_Partitur.pdf",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAfITUPOEUQRKv6_3-sX7_WASLJk1RDhp5GvDhKHNRUfTs"
+      },
+      {
+       "n": "The Music of the Night_A.L. Webber arr. Himes_Stimmen.pdf",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAt3NR-iQTkTJjmm0SU2vzlAe7Y49E2oJlTVLsHKZYCUBA"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
