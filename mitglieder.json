@@ -1,6 +1,6 @@
 {
  "v": 2,
- "t": "2026-12-22T14:47:38.404Z",
+ "t": "2026-12-22T15:03:48.441Z",
  "ml": "https://1drv.ms/f/c/57c0cd6dacd3d1e4/IgAzqv_WOASFTq8qG2kQxKMBAV4Sfaj-egHG8OaJUVrFwR8",
  "ac": "petrol",
  "k": [
@@ -118,7 +118,7 @@
     {
      "n": "Nadal.mp3",
      "u": "https://1drv.ms/v/c/57c0cd6dacd3d1e4/IQDNuUCruqnPRLf-yuAnCJX2AaLGLeB-atVBHDz4-I5gmp0",
-     "du": 0,
+     "du": 264,
      "nr": 8
     }
    ],
@@ -622,22 +622,276 @@
     }
    ],
    "au": [],
-   "st": [],
-   "og": [
+   "st": [
     {
-     "nr": 1,
-     "t": "Fanfare for a new age",
-     "f": [
+     "k": "sop",
+     "n": "Es-Sopran-Cornet",
+     "g": "Cornets",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDi1cj9PZ1gTYBVSlvHDbRhAUFwQjYbYrdkAFOYjH6HY94",
+     "s": [
       {
-       "n": "Fanfare for a new age_Goff Richards_Partitur.pdf",
-       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQC88-wPAgouS6IjF4etd0W_AcMJimgX6GrYKqCMLoz8ZZg"
-      },
-      {
-       "n": "Fanfare for a new age_Goff Richards_Stimmen.pdf",
-       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCoCtRZGEjPQLybhxxXBqWqATAKk6qACmxxh4AZ4_Bmdbo"
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDi1cj9PZ1gTYBVSlvHDbRhAUFwQjYbYrdkAFOYjH6HY94"
       }
      ]
     },
+    {
+     "k": "solo",
+     "n": "Solo-Cornet",
+     "g": "Cornets",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAf8cRblZpsSIkIOJdiRHDNAdMmXnExtUHH8JHpLeSTEvc",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age – Solo-Cornet 1",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQA7-HC7EXmWQaiqO8U9SIG9ASFs8nPaQu7hzAtceK-Ebvg"
+      },
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age – Solo-Cornet 2",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQC3RlNHa97iTo9jXAelTiBAATSZRQz9bqTCjMGJ03dKHdQ"
+      }
+     ]
+    },
+    {
+     "k": "rep",
+     "n": "Repiano-Cornet",
+     "g": "Cornets",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQBGmldyrFqvSpbExpPgnppnAYsp-9KIkZFb4069okdpTws",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQBGmldyrFqvSpbExpPgnppnAYsp-9KIkZFb4069okdpTws"
+      }
+     ]
+    },
+    {
+     "k": "c2",
+     "n": "2. Cornet",
+     "g": "Cornets",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQBAqMymZlO2TrDUskKxOI8IAZc5WRsSQ_jP_OD4YSdnQQI",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQBAqMymZlO2TrDUskKxOI8IAZc5WRsSQ_jP_OD4YSdnQQI"
+      }
+     ]
+    },
+    {
+     "k": "c3",
+     "n": "3. Cornet",
+     "g": "Cornets",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCW-O3awXiYQoPegfmBGzTaAQQWnA_Vax03DqKOx4-iAeY",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCW-O3awXiYQoPegfmBGzTaAQQWnA_Vax03DqKOx4-iAeY"
+      }
+     ]
+    },
+    {
+     "k": "flg",
+     "n": "Flügelhorn",
+     "g": "Cornets",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAUUbBFqHcTSpC8NNlinGejAT-lpg5brPb1m7DF8c8PUgs",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAUUbBFqHcTSpC8NNlinGejAT-lpg5brPb1m7DF8c8PUgs"
+      }
+     ]
+    },
+    {
+     "k": "hs",
+     "n": "Solo-Es-Horn",
+     "g": "Hörner und Mittelstimmen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQChPVrA1BF2T46C0q6avu3BAWdeZDTFZnKgvf6djeuXaHM",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQChPVrA1BF2T46C0q6avu3BAWdeZDTFZnKgvf6djeuXaHM"
+      }
+     ]
+    },
+    {
+     "k": "h1",
+     "n": "1. Es-Horn",
+     "g": "Hörner und Mittelstimmen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQABvKG1W6bZTJItrWnmFE7AAUMqekdPhIFfWtDDrE8KdC0",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQABvKG1W6bZTJItrWnmFE7AAUMqekdPhIFfWtDDrE8KdC0"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "n": "2. Es-Horn",
+     "g": "Hörner und Mittelstimmen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQBS64LA6dV2QYfE2eCxtk43AVqC-emTXMtBwC6gJss8VcA",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQBS64LA6dV2QYfE2eCxtk43AVqC-emTXMtBwC6gJss8VcA"
+      }
+     ]
+    },
+    {
+     "k": "b1",
+     "n": "1. Bariton",
+     "g": "Hörner und Mittelstimmen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDxKbRlxA5qRrJlFyPohU8iAYMlMNkkk1RMz2tbaWFHvA8",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDxKbRlxA5qRrJlFyPohU8iAYMlMNkkk1RMz2tbaWFHvA8"
+      }
+     ]
+    },
+    {
+     "k": "b2",
+     "n": "2. Bariton",
+     "g": "Hörner und Mittelstimmen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDTWANgJC2iRIKTVIBUG9jsARFK1jxSa9rxks6CgcR_S2U",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDTWANgJC2iRIKTVIBUG9jsARFK1jxSa9rxks6CgcR_S2U"
+      }
+     ]
+    },
+    {
+     "k": "eu",
+     "n": "Euphonium",
+     "g": "Hörner und Mittelstimmen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCWTpc2P5agTJwT9Ix5PI7oAZCvzkPzkBGj7PZXbDUceGA",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCWTpc2P5agTJwT9Ix5PI7oAZCvzkPzkBGj7PZXbDUceGA"
+      }
+     ]
+    },
+    {
+     "k": "t1",
+     "n": "1. Posaune",
+     "g": "Posaunen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAzEw4z8pYSTLEgMUGvuU6fAdjcnybk356uDq6_AzHpcFo",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAzEw4z8pYSTLEgMUGvuU6fAdjcnybk356uDq6_AzHpcFo"
+      }
+     ]
+    },
+    {
+     "k": "t2",
+     "n": "2. Posaune",
+     "g": "Posaunen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQChhuR6RDvvRpUyvpxemgldAYprYE_HI4PGFgGee0FvOS0",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQChhuR6RDvvRpUyvpxemgldAYprYE_HI4PGFgGee0FvOS0"
+      }
+     ]
+    },
+    {
+     "k": "bt",
+     "n": "Bassposaune",
+     "g": "Posaunen",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQC3xroJ44IGRItpgIHY_Tf-AaAVrepvPx2hrbhHxisvgsE",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age – Bassposaune 1",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDnlM5hubBsT45VWqoE2XDYAfVlOChDTKktEYaC1dhcED0"
+      },
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age – Bassposaune 2",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDWLjp-ZTc9QYNA3C9BCwYuAXliB0EEGiptsexwQojWmMc"
+      }
+     ]
+    },
+    {
+     "k": "eb",
+     "n": "Es-Bass",
+     "g": "Bässe",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDiipR8vCYcS7l7BLpgRlt7Ad2iS5PrnPpr76qzBva5xeE",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDiipR8vCYcS7l7BLpgRlt7Ad2iS5PrnPpr76qzBva5xeE"
+      }
+     ]
+    },
+    {
+     "k": "bb",
+     "n": "B-Bass",
+     "g": "Bässe",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQB7m6Cl2VnESKbV87RE78IVAYkWcT8locq9IwVmHn7B2Qw",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQB7m6Cl2VnESKbV87RE78IVAYkWcT8locq9IwVmHn7B2Qw"
+      }
+     ]
+    },
+    {
+     "k": "pc",
+     "n": "Percussion",
+     "g": "Percussion",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDvwpCwtxrZQYSBdLF6Ft7FAQ4oLGff5JANikiA3DuR6sA",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age – Percussion 1",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQCSv9UrH97MQZChhhA62eFNAdpJBMPGR1gzpkv_UHqf-Fw"
+      },
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age – Percussion 2",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQDfX1jYUShnTqojG8gtbJRXAay0lbJNTMHJPqUpe65je9I"
+      },
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age – Percussion 3",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAlcqg1kTchRLr6lF_7k5lfAbeUwy3kWw8crdSM94csTJs"
+      }
+     ]
+    },
+    {
+     "k": "sc",
+     "n": "Partitur",
+     "g": "Dirigent",
+     "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAtsLn8uA7bT5V2dF5I-vmOAQK7n8wCKftat7sTBR-RlQE",
+     "s": [
+      {
+       "nr": 1,
+       "t": "Fanfare for a new age",
+       "u": "https://1drv.ms/b/c/57c0cd6dacd3d1e4/IQAtsLn8uA7bT5V2dF5I-vmOAQK7n8wCKftat7sTBR-RlQE"
+      }
+     ]
+    }
+   ],
+   "og": [
     {
      "nr": 2,
      "t": "The Music of the Night",
